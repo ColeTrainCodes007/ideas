@@ -11,8 +11,6 @@ Browse the `ideas/` folder or use the index below.
 ### Security & Hardware
 - [Thermal-Gated NAND PUF](ideas/thermal-puf.md) — temperature as a decryption key, tied to a specific physical chip
 - [Keystroke Acoustic Reconstruction](ideas/keystroke-acoustic.md) — reconstructing what you typed from the sound of your keyboard, including through Zoom calls
-- [Ultrasonic Beacon Detection](ideas/ultrasonic-tracking.md) — the inaudible tones apps use to track you across devices
-- [Covert DNS Exfiltration](ideas/dns-exfiltration.md) — data being smuggled out of networks hidden inside DNS queries
 
 ---
 
